@@ -22,7 +22,6 @@
 - **框架与工具：** React、Vue、Vite、Webpack
 - **其他：** Git、GitHub、Node.js
 
-> 这里可以根据你实际使用和熟悉的技术，继续增删。
 
 ## 最近在做
 
