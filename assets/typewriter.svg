@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title desc">
+  <title id="title">A quiet archive</title>
+  <desc id="desc">A German sentence appears with a typewriter effect, followed by a blinking cursor.</desc>
+  <rect width="1200" height="112" fill="#242326"/>
+  <text x="600" y="24" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="12" letter-spacing="4" fill="#BBAE9C">A QUIET ARCHIVE</text>
+
+  <defs>
+    <clipPath id="typing">
+      <rect x="34" y="34" width="0" height="48">
+        <animate attributeName="width"
+                 from="0" to="1132"
+                 dur="9s" begin="0s" fill="freeze"
+                 calcMode="spline"
+                 keySplines="0.2 0 0.2 1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text x="34" y="70"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic" font-size="23"
+        fill="#E9DFC9"
+        textLength="1132" lengthAdjust="spacingAndGlyphs"
+        clip-path="url(#typing)">Sie sind geboren, um zusammenzufinden, und geboren, um sich zu trennen.</text>
+
+  <rect x="34" y="48" width="3" height="28" fill="#E9DFC9">
+    <animate attributeName="x" from="34" to="1166" dur="9s" begin="0s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0" dur="0.85s"
+             begin="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
