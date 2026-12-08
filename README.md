@@ -2,7 +2,7 @@
 <img src="./assets/typewriter.svg" alt="Sie sind geboren, um zusammenzufinden, und geboren, um sich zu trennen." width="100%" />
 </p>
 <h1 align="center">
-你好，欢迎来到我的小小空间。
+你好，这里是Lico👋
 </h1>
 <p align="center">
 一个喜欢创造、探索和记录的人。
